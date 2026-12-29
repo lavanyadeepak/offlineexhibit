@@ -1,4 +1,4 @@
-# Evidence Box
+# Offline Exhibit
 
 Frame a screenshot or video of an online post with reporting details, ready to submit to law enforcement.
 
